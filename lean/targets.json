@@ -9,5 +9,36 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-071919-9A26-SevenOutcomeSymmetricPOVMIndependence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "86e1bfecbbb210ffa0d71dbf1c29584290fed04d78cdf0f6b301ffc7fce7bce2",
+      "source": {
+        "revision": "5c223029ea7b009f394beae981c776e763e5b5ca",
+        "path": "README.md",
+        "sha256": "cc23705478b2e9089c57ad09cadf7a4763d9c8539b9b457abefa7bd3955ba7f0",
+        "authors": [
+          "Barnik Bhaumik",
+          "Abhijith S",
+          "Anil Shaji",
+          "Debashis Saha"
+        ],
+        "locator": "Page 21, Appendix D, Lemma 1, first assertion and proof through Equation D2",
+        "prior_credit": "Bhaumik, Abhijith, Shaji and Saha state and prove Lemma 1. Codex independently formalizes the normalization and the separating-functional argument."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a rank-one POVM on the four-dimensional complex space with at most 7 outcomes, if every four outcome vectors span the space, their symmetric outer products are linearly independent over the complex numbers.",
+          "title": "Symmetric outer products of rank-one measurements with at most seven outcomes",
+          "value": "The exact dimension-four seven-outcome sufficient condition is proved in Appendix D. The Lean proof constructs two separating linear functionals, contracts the symmetric outer product with both, and also proves that POVM normalization forces at least four outcomes."
+        },
+        "zh": {
+          "statement": "对四维复空间上至多七个结果的秩一 POVM，若任意四个结果向量张成整个空间，则这些向量的对称外积在复数域上线性无关。",
+          "title": "至多七结果秩一测量的对称外积线性无关性",
+          "value": "对四维复空间上至多七个结果的秩一 POVM，若任意四个结果向量张成整个空间，则这些向量的对称外积在复数域上线性无关。"
+        }
+      }
+    }
+  }
 }
