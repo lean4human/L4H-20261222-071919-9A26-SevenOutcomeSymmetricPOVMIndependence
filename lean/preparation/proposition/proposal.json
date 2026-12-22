@@ -1,0 +1,96 @@
+{
+  "clauses": [
+    {
+      "excerpt": "rank-one POVM",
+      "id": "measurement",
+      "lean_fragment": "def rankOneMeasurement",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "every four",
+      "id": "four",
+      "lean_fragment": "def everyFourSpan",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "at most 7 outcomes",
+      "id": "seven",
+      "lean_fragment": "N ≤ 7",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "linearly independent",
+      "id": "independence",
+      "lean_fragment": "LinearIndependent ℂ (fun a => symmetricProduct (v a))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-5c223029ea7b009f394beae981c776e763e5b5ca",
+  "reading": {
+    "en": {
+      "contribution": "The vector outer product with the conjugate ket in the source has entries equal to the product of two unconjugated coordinates. The Lean symmetricProduct definition therefore models the displayed operators exactly.",
+      "credit": "Bhaumik, Abhijith, Shaji and Saha state and prove Lemma 1. Codex independently formalizes the normalization and the separating-functional argument.",
+      "motivation": "The exact dimension-four seven-outcome sufficient condition is proved in Appendix D. The Lean proof constructs two separating linear functionals, contracts the symmetric outer product with both, and also proves that POVM normalization forces at least four outcomes.",
+      "statement": "For a rank-one POVM on the four-dimensional complex space with at most 7 outcomes, if every four outcome vectors span the space, their symmetric outer products are linearly independent over the complex numbers.",
+      "title": "Symmetric outer products of rank-one measurements with at most seven outcomes"
+    },
+    "zh": {
+      "contribution": "结果向量非零，其厄米外积之和为单位矩阵，且任意四个不同结果向量张成四维复空间。",
+      "credit": "保留原文作者的结论归属及本次独立 Lean 证明分工。",
+      "motivation": "对四维复空间上至多七个结果的秩一 POVM，若任意四个结果向量张成整个空间，则这些向量的对称外积在复数域上线性无关。",
+      "statement": "对四维复空间上至多七个结果的秩一 POVM，若任意四个结果向量张成整个空间，则这些向量的对称外积在复数域上线性无关。",
+      "title": "至多七结果秩一测量的对称外积线性无关性"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-071919-9A26-SevenOutcomeSymmetricPOVMIndependence",
+  "review_scope": {
+    "boundary_cases": "All natural outcome counts up to seven. The measurement identity makes counts below four impossible. The critical count is seven, where the remaining six vectors can be divided into groups of three.",
+    "correspondence": {
+      "conclusion": "For a rank-one POVM on the four-dimensional complex space with at most 7 outcomes, if every four outcome vectors span the space, their symmetric outer products are linearly independent over the complex numbers.",
+      "correspondence": "The vector outer product with the conjugate ket in the source has entries equal to the product of two unconjugated coordinates. The Lean symmetricProduct definition therefore models the displayed operators exactly.",
+      "definitions": "The vectors are nonzero and their Hermitian outer products sum to the identity. Every four distinct vectors span the four-dimensional complex space.",
+      "hypotheses": "The vectors are nonzero and their Hermitian outer products sum to the identity. Every four distinct vectors span the four-dimensional complex space.",
+      "reviewer": "site-review-Rn8fL0JEJXzxG1mdlY5X9qOQ0_1GIcgKpDT7vI_sSRc",
+      "scope": "Page 21, Appendix D, Lemma 1, first assertion and proof through Equation D2",
+      "source_statement": "For a rank-one POVM on the four-dimensional complex space with at most 7 outcomes, if every four outcome vectors span the space, their symmetric outer products are linearly independent over the complex numbers."
+    },
+    "dependencies": "Mathlib finite-dimensional linear algebra, complex outer products, finite sums, and where applicable roots of unity, Vandermonde matrices and positive semidefinite matrix lemmas.",
+    "domains": "The vectors are nonzero and their Hermitian outer products sum to the identity. Every four distinct vectors span the four-dimensional complex space.",
+    "nonvacuity": "An orthonormal basis gives four rank-one outcomes with the required span and normalization.",
+    "preparer": "site-publication-5c223029ea7b009f394beae981c776e763e5b5ca",
+    "reviewer": "site-review-Rn8fL0JEJXzxG1mdlY5X9qOQ0_1GIcgKpDT7vI_sSRc",
+    "source_sha256": "cc23705478b2e9089c57ad09cadf7a4763d9c8539b9b457abefa7bd3955ba7f0",
+    "target_digest": "86e1bfecbbb210ffa0d71dbf1c29584290fed04d78cdf0f6b301ffc7fce7bce2"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Barnik Bhaumik",
+      "Abhijith S",
+      "Anil Shaji",
+      "Debashis Saha"
+    ],
+    "locator": "Page 21, Appendix D, Lemma 1, first assertion and proof through Equation D2",
+    "path": "README.md",
+    "prior_credit": "Bhaumik, Abhijith, Shaji and Saha state and prove Lemma 1. Codex independently formalizes the normalization and the separating-functional argument.",
+    "revision": "5c223029ea7b009f394beae981c776e763e5b5ca",
+    "sha256": "cc23705478b2e9089c57ad09cadf7a4763d9c8539b9b457abefa7bd3955ba7f0"
+  },
+  "source_digest": "cc23705478b2e9089c57ad09cadf7a4763d9c8539b9b457abefa7bd3955ba7f0",
+  "sources": {
+    "README.md": {
+      "sha256": "cc23705478b2e9089c57ad09cadf7a4763d9c8539b9b457abefa7bd3955ba7f0"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen scoped BigOperators\n\ndef rankOneMeasurement {N : ℕ} (v : Fin N → Fin 4 → ℂ) : Prop :=\n  (∀ a, v a ≠ 0) ∧\n  ∀ i j : Fin 4,\n    (∑ a, v a i * star (v a j)) = (if i = j then 1 else 0)\n\ndef everyFourSpan {N : ℕ} (v : Fin N → Fin 4 → ℂ) : Prop :=\n  ∀ s : Finset (Fin N), s.card = 4 →\n    Submodule.span ℂ (v '' (s : Set (Fin N))) = ⊤\n\ndef symmetricProduct (v : Fin 4 → ℂ) : Fin 4 → Fin 4 → ℂ :=\n  fun i j => v i * v j\n\ndef wishpool_target_prop : Prop :=\n  ∀ (N : ℕ) (v : Fin N → Fin 4 → ℂ),\n    N ≤ 7 → rankOneMeasurement v → everyFourSpan v →\n    LinearIndependent ℂ (fun a => symmetricProduct (v a))\n",
+    "state": "preparing",
+    "target_digest": "86e1bfecbbb210ffa0d71dbf1c29584290fed04d78cdf0f6b301ffc7fce7bce2"
+  },
+  "target_id": "proposition"
+}

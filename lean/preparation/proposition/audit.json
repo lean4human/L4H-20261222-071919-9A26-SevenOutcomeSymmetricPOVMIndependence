@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Seven outcomes give two groups of three. Smaller groups extend to at most four independent vectors with the selected outcome. Fewer than four outcomes cannot sum to a rank-four identity.",
+      "clause": "measurement",
+      "conclusion": "The rank-one measurement is a premise for the independence assertion. The identity sum excludes families with fewer than four outcomes.",
+      "definitions": "The effects of the indexed measurement are the Hermitian outer products of complex vectors with four coordinates.",
+      "dependencies": "The D2 test uses two complex linear forms chosen by extending bases on their respective groups together with the selected vector.",
+      "hypotheses": "Each outcome vector is nonzero, its Hermitian product contributes to the identity sum, and each four-element index set gives spanning vectors.",
+      "nonvacuity": "The four coordinate unit vectors give a rank-one identity-summing measurement and the only four-element set spans the space.",
+      "quantifiers": "The proposition ranges over every natural outcome count up to seven and every indexed family of complex four-vectors.",
+      "scope_and_credit": "The written proof on page 21 supplies the separating-functional argument. This declaration covers the first assertion of Lemma 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Seven outcomes give two groups of three. Smaller groups extend to at most four independent vectors with the selected outcome. Fewer than four outcomes cannot sum to a rank-four identity.",
+      "clause": "four",
+      "conclusion": "Each group of at most three other vectors, together with the selected outcome, is a subset of an independent set of four.",
+      "definitions": "The entries of the symmetric matrix are products of vector coordinates, as obtained by conjugating the bra of the conjugate vector.",
+      "dependencies": "The D2 test uses two complex linear forms chosen by extending bases on their respective groups together with the selected vector.",
+      "hypotheses": "Each outcome vector is nonzero, its Hermitian product contributes to the identity sum, and each four-element index set gives spanning vectors.",
+      "nonvacuity": "The four coordinate unit vectors give a rank-one identity-summing measurement and the only four-element set spans the space.",
+      "quantifiers": "The spanning requirement ranges over every four-element subset of outcome indices in the given finite family.",
+      "scope_and_credit": "The written proof on page 21 supplies the separating-functional argument. This declaration covers the first assertion of Lemma 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Seven outcomes give two groups of three. Smaller groups extend to at most four independent vectors with the selected outcome. Fewer than four outcomes cannot sum to a rank-four identity.",
+      "clause": "seven",
+      "conclusion": "The bound makes it possible to cover all other outcomes by two sets of at most three for each selected outcome.",
+      "definitions": "The entries of the symmetric matrix are products of vector coordinates, as obtained by conjugating the bra of the conjugate vector.",
+      "dependencies": "The D2 test uses two complex linear forms chosen by extending bases on their respective groups together with the selected vector.",
+      "hypotheses": "Each outcome vector is nonzero, its Hermitian product contributes to the identity sum, and each four-element index set gives spanning vectors.",
+      "nonvacuity": "The four coordinate unit vectors give a rank-one identity-summing measurement and the only four-element set spans the space.",
+      "quantifiers": "Every natural outcome count up to and including seven is quantified before the vector family.",
+      "scope_and_credit": "The written proof on page 21 supplies the separating-functional argument. This declaration covers the first assertion of Lemma 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Seven outcomes give two groups of three. Smaller groups extend to at most four independent vectors with the selected outcome. Fewer than four outcomes cannot sum to a rank-four identity.",
+      "clause": "independence",
+      "conclusion": "Applying the coefficient-isolating functional to a complex linear relation makes the selected coefficient vanish.",
+      "definitions": "The symmetric products are complex bilinear matrices. In entries they use a product of two vector coordinates without conjugating either one.",
+      "dependencies": "The D2 test uses two complex linear forms chosen by extending bases on their respective groups together with the selected vector.",
+      "hypotheses": "Each outcome vector is nonzero, its Hermitian product contributes to the identity sum, and each four-element index set gives spanning vectors.",
+      "nonvacuity": "The four coordinate unit vectors give a rank-one identity-summing measurement and the only four-element set spans the space.",
+      "quantifiers": "The proposition ranges over every natural outcome count up to seven and every indexed family of complex four-vectors.",
+      "scope_and_credit": "The written proof on page 21 supplies the separating-functional argument. This declaration covers the first assertion of Lemma 1.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6add027e7875f4525925854e8d8f2c77bca9cc7400a0856a88376bbefa6822c0",
+  "repository": "lean4human/L4H-20261222-071919-9A26-SevenOutcomeSymmetricPOVMIndependence",
+  "reviewer_operation": "site-review-Rn8fL0JEJXzxG1mdlY5X9qOQ0_1GIcgKpDT7vI_sSRc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first assertion of Appendix D Lemma 1 covers every outcome count up to seven, the rank-one POVM on the four-dimensional complex space, the requirement that every four outcomes span, and complex linear independence of the resulting symmetric products. The Lean proposition covers all four parts. D1 and D2 establish independence by eliminating every coefficient.",
+  "source_digest": "cc23705478b2e9089c57ad09cadf7a4763d9c8539b9b457abefa7bd3955ba7f0",
+  "target_id": "proposition"
+}
