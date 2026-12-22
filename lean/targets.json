@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "86e1bfecbbb210ffa0d71dbf1c29584290fed04d78cdf0f6b301ffc7fce7bce2",
-      "source": {
-        "revision": "5c223029ea7b009f394beae981c776e763e5b5ca",
-        "path": "README.md",
-        "sha256": "cc23705478b2e9089c57ad09cadf7a4763d9c8539b9b457abefa7bd3955ba7f0",
-        "authors": [
-          "Barnik Bhaumik",
-          "Abhijith S",
-          "Anil Shaji",
-          "Debashis Saha"
-        ],
-        "locator": "Page 21, Appendix D, Lemma 1, first assertion and proof through Equation D2",
-        "prior_credit": "Bhaumik, Abhijith, Shaji and Saha state and prove Lemma 1. Codex independently formalizes the normalization and the separating-functional argument."
-      },
       "reading": {
         "en": {
           "statement": "For a rank-one POVM on the four-dimensional complex space with at most 7 outcomes, if every four outcome vectors span the space, their symmetric outer products are linearly independent over the complex numbers.",
@@ -38,7 +23,46 @@
           "title": "至多七结果秩一测量的对称外积线性无关性",
           "value": "对四维复空间上至多七个结果的秩一 POVM，若任意四个结果向量张成整个空间，则这些向量的对称外积在复数域上线性无关。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All natural outcome counts up to seven. The measurement identity makes counts below four impossible. The critical count is seven, where the remaining six vectors can be divided into groups of three.",
+        "correspondence": {
+          "conclusion": "For a rank-one POVM on the four-dimensional complex space with at most 7 outcomes, if every four outcome vectors span the space, their symmetric outer products are linearly independent over the complex numbers.",
+          "correspondence": "The vector outer product with the conjugate ket in the source has entries equal to the product of two unconjugated coordinates. The Lean symmetricProduct definition therefore models the displayed operators exactly.",
+          "definitions": "The vectors are nonzero and their Hermitian outer products sum to the identity. Every four distinct vectors span the four-dimensional complex space.",
+          "hypotheses": "The vectors are nonzero and their Hermitian outer products sum to the identity. Every four distinct vectors span the four-dimensional complex space.",
+          "reviewer": "site-review-Rn8fL0JEJXzxG1mdlY5X9qOQ0_1GIcgKpDT7vI_sSRc",
+          "scope": "Page 21, Appendix D, Lemma 1, first assertion and proof through Equation D2",
+          "source_statement": "For a rank-one POVM on the four-dimensional complex space with at most 7 outcomes, if every four outcome vectors span the space, their symmetric outer products are linearly independent over the complex numbers."
+        },
+        "dependencies": "Mathlib finite-dimensional linear algebra, complex outer products, finite sums, and where applicable roots of unity, Vandermonde matrices and positive semidefinite matrix lemmas.",
+        "domains": "The vectors are nonzero and their Hermitian outer products sum to the identity. Every four distinct vectors span the four-dimensional complex space.",
+        "evidence": {
+          "audit_sha256": "d1e962ce84d4506048f2e89151f2d58d2bdde4998fc6d799a3750bdc537cb6b9",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6add027e7875f4525925854e8d8f2c77bca9cc7400a0856a88376bbefa6822c0"
+        },
+        "nonvacuity": "An orthonormal basis gives four rank-one outcomes with the required span and normalization.",
+        "preparer": "site-publication-5c223029ea7b009f394beae981c776e763e5b5ca",
+        "reviewer": "site-review-Rn8fL0JEJXzxG1mdlY5X9qOQ0_1GIcgKpDT7vI_sSRc",
+        "source_sha256": "cc23705478b2e9089c57ad09cadf7a4763d9c8539b9b457abefa7bd3955ba7f0",
+        "target_digest": "86e1bfecbbb210ffa0d71dbf1c29584290fed04d78cdf0f6b301ffc7fce7bce2"
+      },
+      "source": {
+        "authors": [
+          "Barnik Bhaumik",
+          "Abhijith S",
+          "Anil Shaji",
+          "Debashis Saha"
+        ],
+        "locator": "Page 21, Appendix D, Lemma 1, first assertion and proof through Equation D2",
+        "path": "README.md",
+        "prior_credit": "Bhaumik, Abhijith, Shaji and Saha state and prove Lemma 1. Codex independently formalizes the normalization and the separating-functional argument.",
+        "revision": "5c223029ea7b009f394beae981c776e763e5b5ca",
+        "sha256": "cc23705478b2e9089c57ad09cadf7a4763d9c8539b9b457abefa7bd3955ba7f0"
+      },
+      "state": "ready",
+      "target_digest": "86e1bfecbbb210ffa0d71dbf1c29584290fed04d78cdf0f6b301ffc7fce7bce2"
     }
   }
 }
